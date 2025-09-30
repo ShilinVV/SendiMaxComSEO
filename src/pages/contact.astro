@@ -1,0 +1,68 @@
+---
+import Layout from '../layouts/Layout.astro'
+---
+
+<Layout
+  title="Контакты и поддержка - РазДваВПН"
+  description="Есть вопросы или предложения? Свяжитесь с командой РазДваВПН через форму обратной связи. Мы всегда готовы помочь!"
+>
+  <main class="container mx-auto px-4 py-16">
+    <div class="text-center max-w-3xl mx-auto">
+      <h1 class="text-4xl md:text-5xl font-bold mb-4">Свяжитесь с нами</h1>
+      <p class="text-xl text-gray-400 mb-12">
+        Мы всегда на связи. Если у вас возникли вопросы по работе сервиса, есть
+        предложения по улучшению или вы просто хотите что-то уточнить —
+        заполните форму ниже. Мы ответим вам в ближайшее время.
+      </p>
+    </div>
+    <div
+      class="max-w-lg mx-auto bg-gray-800/50 p-8 rounded-lg border border-gray-700"
+    >
+      <form>
+        <div class="mb-4">
+          <label class="block text-gray-300 text-sm font-bold mb-2" for="name">
+            Ваше имя
+          </label>
+          <input
+            class="shadow appearance-none border border-gray-600 bg-gray-700 rounded w-full py-3 px-4 text-gray-200 leading-tight focus:outline-none focus:shadow-outline"
+            id="name"
+            type="text"
+            placeholder="Иван"
+          />
+        </div>
+        <div class="mb-4">
+          <label class="block text-gray-300 text-sm font-bold mb-2" for="email">
+            Email
+          </label>
+          <input
+            class="shadow appearance-none border border-gray-600 bg-gray-700 rounded w-full py-3 px-4 text-gray-200 leading-tight focus:outline-none focus:shadow-outline"
+            id="email"
+            type="email"
+            placeholder="email@example.com"
+          />
+        </div>
+        <div class="mb-6">
+          <label
+            class="block text-gray-300 text-sm font-bold mb-2"
+            for="message"
+          >
+            Сообщение
+          </label>
+          <textarea
+            class="shadow appearance-none border border-gray-600 bg-gray-700 rounded w-full py-3 px-4 text-gray-200 leading-tight focus:outline-none focus:shadow-outline"
+            id="message"
+            rows="5"
+            placeholder="Ваш вопрос или предложение"></textarea>
+        </div>
+        <div class="flex items-center justify-center">
+          <button
+            class="bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 px-6 rounded-lg transition duration-300 focus:outline-none focus:shadow-outline"
+            type="button"
+          >
+            Отправить
+          </button>
+        </div>
+      </form>
+    </div>
+  </main>
+</Layout>

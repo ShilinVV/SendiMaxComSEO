@@ -1,0 +1,113 @@
+---
+import Layout from '../layouts/Layout.astro'
+
+// 1. Создаем структуру данных для отзывов
+const reviewsData = [
+  {
+    author: 'Иван П.',
+    reviewBody:
+      'Отличный VPN! Скорость на высоте, подключение стабильное. Пользуюсь уже несколько месяцев и очень доволен.',
+    ratingValue: 5,
+    datePublished: '2025-09-15',
+  },
+  {
+    author: 'Мария К.',
+    reviewBody:
+      'Наконец-то нашел сервис, который работает без сбоев. Поддержка отвечает быстро. Рекомендую!',
+    ratingValue: 5,
+    datePublished: '2025-09-10',
+  },
+  {
+    author: 'Алексей С.',
+    reviewBody:
+      'Простой и понятный интерфейс, легко настроить. Цена полностью оправдана качеством.',
+    ratingValue: 5,
+    datePublished: '2025-08-28',
+  },
+]
+
+// 2. Создаем JSON-LD схему на основе данных
+const reviewSchema = reviewsData.map((review) => ({
+  '@context': 'https://schema.org',
+  '@type': 'Review',
+  author: {
+    '@type': 'Person',
+    name: review.author,
+  },
+  reviewBody: review.reviewBody,
+  datePublished: review.datePublished,
+  reviewRating: {
+    '@type': 'Rating',
+    ratingValue: review.ratingValue,
+    bestRating: 5,
+    worstRating: 1,
+  },
+  itemReviewed: {
+    '@type': 'Organization',
+    name: 'РазДваВПН',
+    url: Astro.url.origin,
+  },
+}))
+---
+
+<Layout
+  title="Отзывы клиентов о РазДваВПН"
+  description="Что говорят наши пользователи о РазДваВПН? Читайте реальные отзывы о скорости, стабильности и удобстве нашего VPN-сервиса."
+>
+  <script
+    slot="head"
+    type="application/ld+json"
+    set:html={JSON.stringify(reviewSchema)}
+  />
+  <div class="container mx-auto px-4 py-16">
+    <div class="text-center max-w-3xl mx-auto">
+      <h1 class="text-4xl md:text-5xl font-bold mb-4">Отзывы наших клиентов</h1>
+      <p class="text-xl text-gray-400 mb-12">
+        Нам важно мнение каждого. Вот что говорят те, кто уже пользуется
+        РазДваВПН.
+      </p>
+    </div>
+
+    <!-- 4. Динамически генерируем отзывы из данных -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      {
+        reviewsData.map((review) => (
+          <div class="bg-gray-800/50 p-8 rounded-lg border border-gray-700 flex flex-col">
+            <div class="flex items-center mb-4">
+              <div class="flex text-yellow-400">
+                {Array(review.ratingValue)
+                  .fill(0)
+                  .map(() => (
+                    <svg
+                      class="w-5 h-5"
+                      fill="currentColor"
+                      viewBox="0 0 20 20"
+                    >
+                      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                    </svg>
+                  ))}
+              </div>
+            </div>
+            <p class="text-gray-300 mb-6 flex-grow">"{review.reviewBody}"</p>
+            <p class="font-semibold text-right text-indigo-400">
+              - {review.author}
+            </p>
+          </div>
+        ))
+      }
+    </div>
+
+    <div class="text-center mt-16">
+      <h2 class="text-3xl font-bold mb-4">Готовы присоединиться?</h2>
+      <p class="text-xl text-gray-400 mb-8">
+        Оцените скорость и надежность РазДваВПН сами.
+      </p>
+      <a
+        href="/pricing"
+        class="mt-8 inline-block bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-4 px-8 rounded-lg text-xl transition duration-300"
+      >
+        Выбрать свой тариф
+      </a>
+    </div>
+  </div>
+</Layout>

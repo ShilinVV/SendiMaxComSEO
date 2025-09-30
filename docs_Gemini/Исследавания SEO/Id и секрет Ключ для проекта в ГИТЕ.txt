@@ -1,0 +1,5 @@
+секретный Ключ Client secret
+82b97229c5ec51791f5785a898433870e7a458a4
+
+Client ID
+Ov23li4AAxXWsKfkeLKg

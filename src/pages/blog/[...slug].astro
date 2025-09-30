@@ -1,0 +1,76 @@
+---
+export const prerender = true
+import { getCollection } from 'astro:content'
+import Layout from '../../layouts/Layout.astro'
+
+export async function getStaticPaths() {
+  const posts = await getCollection('posts')
+  return posts.map((post) => ({
+    params: { slug: post.slug },
+    props: post,
+  }))
+}
+type Props = Awaited<ReturnType<typeof getStaticPaths>>[number]['props']
+
+const post = Astro.props
+const { Content } = await post.render()
+const pubDate = new Date(post.data.pubDate)
+
+// --- JSON-LD Schema ---
+const articleSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: post.data.title,
+  description: post.data.description,
+  image: new URL(post.data.heroImage, Astro.url).href,
+  datePublished: pubDate.toISOString(),
+  author: {
+    '@type': 'Organization',
+    name: 'SendiMax',
+  },
+  publisher: {
+    '@type': 'Organization',
+    name: 'SendiMax',
+    logo: {
+      '@type': 'ImageObject',
+      url: new URL('/favicon.svg', Astro.url).href,
+    },
+  },
+  mainEntityOfPage: {
+    '@type': 'WebPage',
+    '@id': Astro.url.href,
+  },
+}
+---
+
+<Layout
+  title={post.data.title}
+  description={post.data.description}
+  extraSchema={articleSchema}
+>
+  <main class="container mx-auto px-4 py-16">
+    <article class="max-w-3xl mx-auto">
+      <img
+        src={post.data.heroImage}
+        alt=""
+        class="aspect-video rounded-md mb-8"
+        fetchpriority="high"
+      />
+      <h1 class="text-4xl md:text-5xl font-bold mb-4">{post.data.title}</h1>
+      <time datetime={pubDate.toISOString()} class="text-sm text-gray-500">
+        {
+          pubDate.toLocaleDateString('ru-RU', {
+            year: 'numeric',
+            month: 'long',
+            day: 'numeric',
+          })
+        }
+      </time>
+      <div
+        class="prose prose-xl mx-auto mt-8 text-gray-300 prose-headings:text-white prose-a:text-indigo-400 prose-strong:text-white"
+      >
+        <Content />
+      </div>
+    </article>
+  </main>
+</Layout>

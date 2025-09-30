@@ -1,0 +1,55 @@
+---
+import { getCollection } from 'astro:content'
+import Layout from '../layouts/Layout.astro'
+
+const posts = (await getCollection('posts')).sort(
+  (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
+)
+---
+
+<Layout
+  title="Блог о маркетинге и автоматизации - SendiMax"
+  description="Полезные статьи, новости и советы по маркетингу и автоматизации от команды SendiMax."
+>
+  <div class="container mx-auto px-4 py-16">
+    <div class="text-center max-w-3xl mx-auto">
+      <h1 class="text-4xl md:text-5xl font-bold mb-4">Наш блог</h1>
+      <p class="text-xl text-gray-400 mb-12">
+        Здесь мы делимся новостями, полезными советами по маркетингу и
+        рассказываем о том, как получить максимум от использования SendiMax.
+      </p>
+    </div>
+    <section>
+      <ul class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        {
+          posts.map((post) => (
+            <li class="bg-gray-800/50 p-6 rounded-lg border border-gray-700 flex flex-col">
+              <a href={`/blog/${post.slug}/`}>
+                <img
+                  src={post.data.heroImage}
+                  alt=""
+                  class="aspect-video rounded-md mb-4"
+                  loading="lazy"
+                />
+                <h2 class="text-2xl font-semibold mb-2 text-white">
+                  {post.data.title}
+                </h2>
+                <p class="text-gray-400 mb-4">{post.data.description}</p>
+                <time
+                  datetime={post.data.pubDate.toISOString()}
+                  class="text-sm text-gray-500"
+                >
+                  {post.data.pubDate.toLocaleDateString('ru-RU', {
+                    year: 'numeric',
+                    month: 'long',
+                    day: 'numeric',
+                  })}
+                </time>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+  </div>
+</Layout>

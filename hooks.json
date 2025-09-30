@@ -1,0 +1,17 @@
+[
+  {
+    "id": "redeploy-razdvavpn-site",
+    "execute-command": "/var/www/razdvavpn_seo/deploy.sh",
+    "command-working-directory": "/var/www/razdvavpn_seo/",
+    "trigger-rule": {
+      "match": {
+        "type": "payload-hash-sha256",
+        "secret": "E4g8hK2jP5n8rB3q",
+        "parameter": {
+          "source": "header",
+          "name": "X-Hub-Signature-256"
+        }
+      }
+    }
+  }
+]

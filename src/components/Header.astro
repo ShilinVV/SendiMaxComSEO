@@ -1,0 +1,87 @@
+---
+
+---
+
+<header class="bg-gray-800 text-white relative">
+  <div class="container mx-auto flex justify-between items-center p-4">
+    <a href="/" class="text-2xl font-bold">РазДваВПН</a>
+
+    <!-- Desktop Menu -->
+    <nav class="hidden md:flex space-x-4">
+      <a href="/" class="hover:text-gray-300">Главная</a>
+      <a href="/pricing" class="hover:text-gray-300">Цены</a>
+      <a href="/reviews" class="hover:text-gray-300">Отзывы</a>
+      <a href="/about" class="hover:text-gray-300">О нас</a>
+      <a href="/contact" class="hover:text-gray-300">Контакты</a>
+      <a href="/faq" class="hover:text-gray-300">FAQ</a>
+      <a href="/blog" class="hover:text-gray-300">Блог</a>
+    </nav>
+
+    <!-- Burger Button -->
+    <button id="burger-button" class="md:hidden focus:outline-none">
+      <svg
+        class="w-6 h-6"
+        fill="none"
+        stroke="currentColor"
+        viewBox="0 0 24 24"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          d="M4 6h16M4 12h16m-7 6h7"></path>
+      </svg>
+    </button>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="hidden md:hidden">
+    <nav class="px-2 pt-2 pb-4 space-y-1 sm:px-3">
+      <a
+        href="/"
+        class="block px-3 py-2 rounded-md text-base font-medium hover:bg-gray-700"
+        >Главная</a
+      >
+      <a
+        href="/pricing"
+        class="block px-3 py-2 rounded-md text-base font-medium hover:bg-gray-700"
+        >Цены</a
+      >
+      <a
+        href="/reviews"
+        class="block px-3 py-2 rounded-md text-base font-medium hover:bg-gray-700"
+        >Отзывы</a
+      >
+      <a
+        href="/about"
+        class="block px-3 py-2 rounded-md text-base font-medium hover:bg-gray-700"
+        >О нас</a
+      >
+      <a
+        href="/contact"
+        class="block px-3 py-2 rounded-md text-base font-medium hover:bg-gray-700"
+        >Контакты</a
+      >
+      <a
+        href="/faq"
+        class="block px-3 py-2 rounded-md text-base font-medium hover:bg-gray-700"
+        >FAQ</a
+      >
+      <a
+        href="/blog"
+        class="block px-3 py-2 rounded-md text-base font-medium hover:bg-gray-700"
+        >Блог</a
+      >
+    </nav>
+  </div>
+</header>
+
+<script>
+  const burgerButton = document.getElementById('burger-button')
+  const mobileMenu = document.getElementById('mobile-menu')
+
+  burgerButton.addEventListener('click', () => {
+    mobileMenu.classList.toggle('hidden')
+  })
+</script>
