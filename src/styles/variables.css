@@ -8,4 +8,5 @@
   --primary-gradient: linear-gradient(45deg, #00bfff, #1e90ff);
   --update-gradient: linear-gradient(45deg, #8a2be2, #9370db);
   --sunrise-gradient: linear-gradient(90deg, #1e90ff, #00bfff, #1e90ff);
+  --cta-gradient: linear-gradient(45deg, #00FF00, #E0115F);
 }
