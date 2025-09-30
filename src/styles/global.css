@@ -3,11 +3,3 @@ body {
   background: var(--sunrise-gradient);
   color: white;
 }
-
-.glass-container {
-  background-color: rgba(255, 255, 255, 0.1);
-  backdrop-filter: blur(10px);
-  border-radius: 24px;
-  padding: 32px;
-  margin: 32px;
-}
