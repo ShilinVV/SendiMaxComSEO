@@ -1,0 +1,11 @@
+:root {
+  --primary-color: #00bfff;
+  --text-dark-blue: #2c3e50;
+  --text-light: #6c757d;
+  --bg-light: #f8f9fa;
+  --border-color: #ddd;
+
+  --primary-gradient: linear-gradient(45deg, #00bfff, #1e90ff);
+  --update-gradient: linear-gradient(45deg, #8a2be2, #9370db);
+  --sunrise-gradient: linear-gradient(90deg, #1e90ff, #00bfff, #1e90ff);
+}
