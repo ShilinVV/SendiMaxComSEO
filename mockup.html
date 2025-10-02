@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Макет Главной Страницы - SendiMax</title>
+    <style>
+      body {
+        font-family:
+          -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica,
+          Arial, sans-serif;
+        line-height: 1.6;
+        color: #333;
+        background-color: #f9f9f9;
+        margin: 0;
+        padding: 0;
+      }
+      .container {
+        max-width: 960px;
+        margin: 20px auto;
+        padding: 20px;
+        background-color: #fff;
+        border-radius: 8px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      }
+      header,
+      footer {
+        background-color: #2c3e50;
+        color: #ecf0f1;
+        padding: 20px;
+        text-align: center;
+      }
+      header h1,
+      footer p {
+        margin: 0;
+      }
+      section {
+        border-bottom: 1px solid #ecf0f1;
+        padding: 40px 20px;
+      }
+      section:last-child {
+        border-bottom: none;
+      }
+      h1,
+      h2,
+      h3 {
+        color: #34495e;
+      }
+      h1 {
+        font-size: 2.5em;
+        text-align: center;
+      }
+      h2 {
+        font-size: 2em;
+        text-align: center;
+        margin-bottom: 30px;
+      }
+      h3 {
+        font-size: 1.5em;
+      }
+      .cta-button {
+        display: inline-block;
+        background-color: #3498db;
+        color: #fff;
+        padding: 12px 25px;
+        text-decoration: none;
+        border-radius: 5px;
+        font-weight: bold;
+        text-align: center;
+      }
+      .hero {
+        text-align: center;
+        padding: 60px 20px;
+        background-color: #ecf0f1;
+      }
+      .screenshots {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+        text-align: center;
+      }
+      .placeholder {
+        background-color: #bdc3c7;
+        color: #fff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 200px;
+        border-radius: 8px;
+        font-size: 1.2em;
+      }
+      .features-grid,
+      .audience-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 30px;
+      }
+      .feature-card,
+      .audience-card {
+        background: #ecf0f1;
+        padding: 20px;
+        border-radius: 8px;
+      }
+      .how-it-works-steps {
+        display: flex;
+        justify-content: space-around;
+        text-align: center;
+      }
+      .step {
+        max-width: 30%;
+      }
+      .step .number {
+        font-size: 3em;
+        font-weight: bold;
+        color: #3498db;
+      }
+      .differentiator {
+        background-color: #e8f4fd;
+        border-left: 5px solid #3498db;
+        padding: 20px;
+        margin: 40px 0;
+      }
+      .final-cta {
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>[Логотип] SendiMax</h1>
+      <p>Навигация: Главная | Цены | FAQ | Блог</p>
+    </header>
+
+    <div class="container">
+      <!-- 1. HERO SECTION -->
+      <section class="hero">
+        <h1>SendiMax: Массовые рассылки в Telegram-боте</h1>
+        <p style="font-size: 1.2em; max-width: 700px; margin: 20px auto">
+          SendiMax — это простое Веб-приложение, которое превращает
+          Telegram-бота в мощный инструмент, позволяющий рассылать новости,
+          анонсы, уведомления и посты.
+        </p>
+        <p>
+          <strong
+            >Никакого программирования, сложных интеграций и долгого
+            обучения.</strong
+          >
+        </p>
+        <br />
+        <a href="#pricing" class="cta-button">Начать пользоваться бесплатно</a>
+      </section>
+
+      <!-- 2. SCREENSHOTS SECTION -->
+      <section>
+        <h2>Максимальная простота и скорость</h2>
+        <div class="screenshots">
+          <div class="placeholder">Заглушка для скриншота 1</div>
+          <div class="placeholder">Заглушка для скриншота 2</div>
+          <div class="placeholder">Заглушка для скриншота 3</div>
+        </div>
+      </section>
+
+      <!-- 3. FEATURES SECTION -->
+      <section>
+        <h2>Что можно делать в SendiMax?</h2>
+        <div class="features-grid">
+          <div class="feature-card">
+            <h3>Создавать сообщения от простых до сложных</h3>
+            <p>
+              Пишите простой текст, используйте форматирование (**жирный**,
+              *курсив*), добавляйте изображения с текстом, отправляйте видео и
+              документы.
+            </p>
+          </div>
+          <div class="feature-card">
+            <h3>Добавлять кнопки с действиями</h3>
+            <p>
+              Размещая в сообщении интерактивные кнопки со ссылками, подписчики
+              смогут перейти на сайт, зарегистрироваться на мероприятие и узнать
+              подробности.
+            </p>
+          </div>
+          <div class="feature-card">
+            <h3>Запускать рассылки в один клик</h3>
+            <p>
+              Информация доходит до каждого лично, как прямое сообщение. Ваше
+              сообщение будет выглядеть именно так, как вы задумали.
+            </p>
+          </div>
+          <div class="feature-card">
+            <h3>Работать с черновиками</h3>
+            <p>
+              Начните создавать сообщение сейчас, а отправьте позже. Функция
+              черновиков сохранит вашу работу.
+            </p>
+          </div>
+          <div class="feature-card">
+            <h3>Следить за базой</h3>
+            <p>
+              Видите общее количество ваших подписчиков и историю отправленных
+              рассылок в простом разделе со статистикой.
+            </p>
+          </div>
+          <div class="feature-card">
+            <h3>Быстро, Просто, Без кода</h3>
+            <p>
+              SendiMax позволяет отправлять сообщения всем подписчикам быстро,
+              просто, без программирования и сложных настроек.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. HOW IT WORKS SECTION -->
+      <section>
+        <h2>Как начать? Всего 3 шага</h2>
+        <div class="how-it-works-steps">
+          <div class="step">
+            <div class="number">1</div>
+            <h3>Получите токен</h3>
+            <p>
+              Создайте бота в @BotFather и получите специальный ключ (токен) для
+              вашего бота.
+            </p>
+          </div>
+          <div class="step">
+            <div class="number">2</div>
+            <h3>Введите ключ в SendiMax</h3>
+            <p>Введите этот ключ в SendiMax в разделе настроек.</p>
+          </div>
+          <div class="step">
+            <div class="number">3</div>
+            <h3>Готово к рассылке!</h3>
+            <p>
+              Приложение автоматически всё настроит, и вы готовы к отправке
+              сообщений.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. KEY DIFFERENTIATOR -->
+      <section class="differentiator">
+        <h3>Личная доставка каждому, в отличие от каналов и чатов</h3>
+        <p>
+          Сообщения от бота приходят каждому подписчику персонально. Это делает
+          рассылку более заметной и увеличивает отклик.
+        </p>
+      </section>
+
+      <!-- 6. TARGET AUDIENCE SECTION -->
+      <section>
+        <h2>SendiMax будет полезен для:</h2>
+        <div class="audience-grid">
+          <div class="audience-card">
+            <strong>Организаторов мероприятий:</strong> для информирования
+            участников о времени начала, изменениях в программе и важных
+            анонсах.
+          </div>
+          <div class="audience-card">
+            <strong>Преподавателей и коучей:</strong> для рассылки учебных
+            материалов, домашних заданий и напоминаний.
+          </div>
+          <div class="audience-card">
+            <strong>Малого и среднего бизнеса:</strong> для отправки клиентам
+            информации об акциях, новых поступлениях и статусах заказов.
+          </div>
+          <div class="audience-card">
+            <strong>Муниципальных служб и НКО:</strong> для быстрого оповещения
+            жителей о новостях, событиях и инициативах.
+          </div>
+          <div class="audience-card">
+            <strong>Блогеров и экспертов:</strong> для личного контакта с самой
+            вовлеченной частью аудитории.
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. PRACTICAL APPLICATION -->
+      <section>
+        <h2>Практическое применение</h2>
+        <p>Создайте бота, получите его QR-код и ссылку. Разместите их:</p>
+        <ul>
+          <li>на стендах во время мероприятия</li>
+          <li>в подписи email-рассылок</li>
+          <li>на страницах сайта и в социальных сетях</li>
+          <li>в шапке профиля в соцсетях</li>
+        </ul>
+        <p>
+          Подключая бота к SendiMax — вы сможете отправлять персональные
+          уведомления всем, кто подписался.
+        </p>
+      </section>
+
+      <!-- 8. FINAL CTA -->
+      <section class="final-cta">
+        <h2>Готовое универсальное решение для рассылки в Телеграмм-боте</h2>
+        <br />
+        <a href="#pricing" class="cta-button">Попробовать SendiMax сейчас</a>
+      </section>
+    </div>
+
+    <footer>
+      <p>&copy; 2025 SendiMax. Все права защищены.</p>
+    </footer>
+  </body>
+</html>

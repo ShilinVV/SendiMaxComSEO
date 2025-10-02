@@ -3,105 +3,332 @@ import Layout from '../layouts/Layout.astro'
 ---
 
 <Layout
-  title="SendiMax - Простой и мощный инструмент для ваших Telegram-ботов"
-  description="Автоматизируйте рассылки в Telegram без программирования. SendiMax превратит вашего бота в эффективный канал общения с аудиторией."
+  title="SendiMax: Массовые рассылки в Telegram-боте | Просто и Быстро"
+  description="SendiMax — это простое Веб-приложение, которое превращает вашего Telegram-бота в мощный инструмент для рассылки новостей, анонсов и уведомлений. Начните сейчас!"
 >
-
-  <section class="container mx-auto px-4 pb-16 text-center">
+  <section class="container mx-auto px-4 pt-0 pb-8 text-center">
     <div class="relative h-64 md:h-80 mb-4">
-      <h1 class="sr-only">SendiMax</h1>
-      <img src="/Left Circular 3 Stroke.svg" alt="Анимированные вращающиеся линии" class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 h-[110%] w-auto" />
-      <img src="/logobaner-sendimax-548_454-nofon.webp" alt="Концептуальный образ SendiMax" class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 h-5/6 w-auto" />
+      <img
+        src="/Left Circular 3 Stroke.svg"
+        alt="Анимированные вращающиеся линии"
+        class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 h-[110%] w-auto"
+      />
+      <img
+        src="/logobaner-sendimax-548_454-nofon.webp"
+        alt="Концептуальный образ SendiMax"
+        class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 h-5/6 w-auto"
+      />
     </div>
-    <p class="text-xl text-gray-400">
-      Простой и мощный инструмент для ваших Telegram-ботов
+    <h1 class="text-4xl md:text-5xl font-bold mb-4">
+      SendiMax: Массовые рассылки в Telegram-боте
+    </h1>
+    <p class="text-xl text-gray-400 max-w-3xl mx-auto">
+      SendiMax — это простое Веб-приложение, которое превращает Telegram-бота в
+      мощный инструмент для рассылки новостей, анонсов и уведомлений.
+      <br />
+      <strong class="text-white"
+        >Никакого программирования, сложных интеграций и долгого обучения.</strong
+      >
+    </p>
+  </section>
+
+  <section class="container mx-auto px-4 py-8">
+    <div class="flex flex-col md:flex-row gap-8 items-center">
+      <!-- Left Column: Image -->
+      <div class="md:w-1/2">
+        <img
+          src="/Holder-Sendimax.webp"
+          alt="Интерфейс SendiMax с пояснениями ключевых функций"
+          class="rounded-lg shadow-2xl w-full"
+        />
+      </div>
+      <!-- Right Column: Features -->
+      <div class="md:w-1/2">
+        <h2 class="text-3xl font-bold mb-6">Что можно делать в SendiMax?</h2>
+        <ul class="text-left space-y-6">
+          <li
+            class="glass-container card-hover border border-[#93b418] rounded-lg p-4 flex items-start text-base text-gray-300"
+          >
+            <i
+              class="fa-solid fa-pen-to-square text-2xl w-8 text-[#93b418] mr-4 mt-1"
+            ></i>
+            <span
+              ><strong class="text-white">Создавать сообщения:</strong> от простого
+              текста до постов с форматированием, фото, видео и документами.</span
+            >
+          </li>
+          <li
+            class="glass-container card-hover border border-[#93b418] rounded-lg p-4 flex items-start text-base text-gray-300"
+          >
+            <i
+              class="fa-solid fa-hand-pointer text-2xl w-8 text-[#93b418] mr-4 mt-1"
+            ></i>
+            <span
+              ><strong class="text-white"
+                >Добавлять интерактивные кнопки:</strong
+              > направляйте подписчиков на сайт, на страницу регистрации или опроса.</span
+            >
+          </li>
+          <li
+            class="glass-container card-hover border border-[#93b418] rounded-lg p-4 flex items-start text-base text-gray-300"
+          >
+            <i
+              class="fa-solid fa-floppy-disk text-2xl w-8 text-[#93b418] mr-4 mt-1"
+            ></i>
+            <span
+              ><strong class="text-white">Работать с черновиками:</strong> начните
+              сейчас, а отправьте позже. Ваша работа будет сохранена.</span
+            >
+          </li>
+          <li
+            class="glass-container card-hover border border-[#93b418] rounded-lg p-4 flex items-start text-base text-gray-300"
+          >
+            <i
+              class="fa-solid fa-paper-plane text-2xl w-8 text-[#93b418] mr-4 mt-1"
+            ></i>
+            <span
+              ><strong class="text-white"
+                >Запускать рассылки в один клик:</strong
+              > информация доходит до каждого подписчика личным сообщением.</span
+            >
+          </li>
+          <li
+            class="glass-container card-hover border border-[#93b418] rounded-lg p-4 flex items-start text-base text-gray-300"
+          >
+            <i
+              class="fa-solid fa-chart-line text-2xl w-8 text-[#93b418] mr-4 mt-1"
+            ></i>
+            <span
+              ><strong class="text-white">Следить за статистикой:</strong> отслеживайте
+              количество подписчиков и историю рассылок.</span
+            >
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="container mx-auto px-4 py-16">
+    <h2 class="text-3xl md:text-4xl font-bold mb-10 text-center">
+      Как начать? Всего 3 шага
+    </h2>
+    <div class="grid md:grid-cols-3 gap-8">
+      <div
+        class="glass-container rounded-lg card-hover p-8 text-center border border-white"
+      >
+        <div class="flex items-center justify-center mb-4 h-12">
+          <div class="inline-block border-b-2 border-white pb-2">
+            <i class="fa-solid fa-person-walking text-4xl text-green-400"></i>
+          </div>
+        </div>
+        <h3 class="text-2xl font-semibold mb-3 text-white">Шаг 1</h3>
+        <p class="text-white">
+          Создайте Логин и Пароль для входа в приложение.
+        </p>
+      </div>
+      <div
+        class="glass-container rounded-lg card-hover p-8 text-center border border-white"
+      >
+        <div class="flex items-center justify-center mb-4 h-12">
+          <div class="inline-flex space-x-2 border-b-2 border-white pb-2">
+            <i class="fa-solid fa-person-walking text-4xl text-green-400"></i>
+            <i class="fa-solid fa-person-walking text-4xl text-green-400"></i>
+          </div>
+        </div>
+        <h3 class="text-2xl font-semibold mb-3 text-white">Шаг 2</h3>
+        <p class="text-white">
+          Получите и скопируйте токен вашего Telegram-бота в @BotFather.
+        </p>
+      </div>
+      <div
+        class="glass-container rounded-lg card-hover p-8 text-center border border-white"
+      >
+        <div class="flex items-center justify-center mb-4 h-12">
+          <div class="inline-flex space-x-2 border-b-2 border-white pb-2">
+            <i class="fa-solid fa-person-walking text-4xl text-green-400"></i>
+            <i class="fa-solid fa-person-walking text-4xl text-green-400"></i>
+            <i class="fa-solid fa-person-walking text-4xl text-green-400"></i>
+          </div>
+        </div>
+        <h3 class="text-2xl font-semibold mb-3 text-white">Шаг 3</h3>
+        <p class="text-white">
+          Вставьте токен в окне "Настройки" и сохраните. Готово!
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="container mx-auto px-4 py-16">
+    <h2 class="text-3xl md:text-4xl font-bold mb-10 text-center">
+      SendiMax будет полезен для:
+    </h2>
+    <div class="marquee-wrapper">
+      <div class="marquee-content">
+        <div
+          class="marquee-item rounded-lg p-6 bg-[#2a1ee1] border border-[#110c5a]"
+        >
+          <strong>Организаторов мероприятий:</strong> для информирования участников
+          о времени начала, изменениях в программе и важных анонсах.
+        </div>
+        <div
+          class="marquee-item rounded-lg p-6 bg-[#2a1ee1] border border-[#110c5a]"
+        >
+          <strong>Преподавателей и коучей:</strong> для рассылки учебных материалов,
+          домашних заданий и напоминаний.
+        </div>
+        <div
+          class="marquee-item rounded-lg p-6 bg-[#2a1ee1] border border-[#110c5a]"
+        >
+          <strong>Малого и среднего бизнеса:</strong> для отправки клиентам информации
+          об акциях, новых поступлениях и статусах заказов.
+        </div>
+        <div
+          class="marquee-item rounded-lg p-6 bg-[#2a1ee1] border border-[#110c5a]"
+        >
+          <strong>Муниципальных служб и НКО:</strong> для быстрого оповещения жителей
+          о новостях, событиях и инициативах.
+        </div>
+        <div
+          class="marquee-item rounded-lg p-6 bg-[#2a1ee1] border border-[#110c5a]"
+        >
+          <strong>Блогеров и экспертов:</strong> для личного контакта с самой вовлеченной
+          частью аудитории.
+        </div>
+        <!-- Duplicated content for seamless scroll -->
+        <div
+          class="marquee-item rounded-lg p-6 bg-[#2a1ee1] border border-[#110c5a]"
+        >
+          <strong>Организаторов мероприятий:</strong> для информирования участников
+          о времени начала, изменениях в программе и важных анонсах.
+        </div>
+        <div
+          class="marquee-item rounded-lg p-6 bg-[#2a1ee1] border border-[#110c5a]"
+        >
+          <strong>Преподавателей и коучей:</strong> для рассылки учебных материалов,
+          домашних заданий и напоминаний.
+        </div>
+        <div
+          class="marquee-item rounded-lg p-6 bg-[#2a1ee1] border border-[#110c5a]"
+        >
+          <strong>Малого и среднего бизнеса:</strong> для отправки клиентам информации
+          об акциях, новых поступлениях и статусах заказов.
+        </div>
+        <div
+          class="marquee-item rounded-lg p-6 bg-[#2a1ee1] border border-[#110c5a]"
+        >
+          <strong>Муниципальных служб и НКО:</strong> для быстрого оповещения жителей
+          о новостях, событиях и инициативах.
+        </div>
+        <div
+          class="marquee-item rounded-lg p-6 bg-[#2a1ee1] border border-[#110c5a]"
+        >
+          <strong>Блогеров и экспертов:</strong> для личного контакта с самой вовлеченной
+          частью аудитории.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section
+    class="container mx-auto px-4 py-16 text-center bg-blue-900/20 rounded-lg"
+  >
+    <h3 class="text-3xl font-bold mb-4">
+      Личная доставка каждому, в отличие от каналов
+    </h3>
+    <p class="text-xl text-gray-300 max-w-4xl mx-auto">
+      Сообщения от бота приходят каждому подписчику персонально. Это делает
+      рассылку более заметной и увеличивает отклик.
     </p>
   </section>
 
   <section class="container mx-auto px-4 py-16">
     <h2 class="text-3xl md:text-4xl font-bold mb-10 text-center">
+      Практическое применение
     </h2>
-    <div class="grid md:grid-cols-3 gap-8">
-      <div class="glass-container rounded-lg card-hover" style="border: 1px solid white;">
-        <div class="flex items-center justify-center mb-4">
-          <i class="fa-solid fa-pen-to-square text-4xl text-blue-500"></i>
-        </div>
-        <h3 class="text-2xl font-semibold mb-3 text-center">
-          Визуальный конструктор
-        </h3>
-        <p class="text-gray-400 text-center">
-          Создавайте сообщения с поддержкой Markdown, прикрепляйте медиа и
-          кнопки.
-        </p>
-      </div>
-      <div class="glass-container rounded-lg card-hover" style="border: 1px solid white;">
-        <div class="flex items-center justify-center mb-4">
-          <i class="fa-solid fa-hand-pointer text-4xl text-blue-500"></i>
-        </div>
-        <h3 class="text-2xl font-semibold mb-3 text-center">
-          Интерактивные кнопки
-        </h3>
-        <p class="text-gray-400 text-center">
-          Добавляйте к сообщениям кнопки со ссылками для вовлечения аудитории.
-        </p>
-      </div>
-      <div class="glass-container rounded-lg card-hover" style="border: 1px solid white;">
-        <div class="flex items-center justify-center mb-4">
-          <i class="fa-solid fa-paper-plane text-4xl text-blue-500"></i>
-        </div>
-        <h3 class="text-2xl font-semibold mb-3 text-center">
-          Массовые рассылки
-        </h3>
-        <p class="text-gray-400 text-center">
-          Отправляйте сообщения всей вашей базе подписчиков в несколько кликов.
-        </p>
-      </div>
+    <div class="text-center max-w-3xl mx-auto">
+      <p class="text-lg text-gray-300 mb-4">
+        Создайте бота, получите его QR-код и ссылку. Разместите их:
+      </p>
+      <ul
+        class="list-disc list-inside inline-block text-left text-lg text-gray-400 space-y-2"
+      >
+        <li>на стендах во время мероприятия</li>
+        <li>в подписи email-рассылок</li>
+        <li>на страницах сайта и в социальных сетях</li>
+        <li>в шапке профиля в соцсетях</li>
+      </ul>
+      <p class="text-lg text-gray-300 mt-4">
+        Подключая бота к SendiMax — вы сможете отправлять персональные
+        уведомления всем, кто подписался.
+      </p>
     </div>
   </section>
 
-  <section class="container mx-auto px-4 py-16">
-    <h2 class="text-3xl md:text-4xl font-bold mb-10 text-center">
-      Как начать пользоваться
+  <section class="container mx-auto px-4 py-16 text-center">
+    <h2 class="text-4xl font-bold mb-4">
+      Готовое универсальное решение для рассылки в Телеграмм-боте
     </h2>
-    <div class="grid md:grid-cols-3 gap-8">
-      <div class="glass-container rounded-lg card-hover" style="border: 1px solid white;">
-        <div class="flex items-center justify-center mb-4">
-          <i class="fa-solid fa-robot text-4xl text-blue-500"></i>
-        </div>
-        <h3 class="text-2xl font-semibold mb-3 text-center">Шаг 1</h3>
-        <p class="text-gray-400 text-center">
-          Получите токен вашего бота в @BotFather
-        </p>
-      </div>
-      <div class="glass-container rounded-lg card-hover" style="border: 1px solid white;">
-        <div class="flex items-center justify-center mb-4">
-          <i class="fa-solid fa-paste text-4xl text-blue-500"></i>
-        </div>
-        <h3 class="text-2xl font-semibold mb-3 text-center">Шаг 2</h3>
-        <p class="text-gray-400 text-center">
-          Вставьте токен в настройках SendiMax
-        </p>
-      </div>
-      <div class="glass-container rounded-lg card-hover" style="border: 1px solid white;">
-        <div class="flex items-center justify-center mb-4">
-          <i class="fa-solid fa-check text-4xl text-blue-500"></i>
-        </div>
-        <h3 class="text-2xl font-semibold mb-3 text-center">Шаг 3</h3>
-        <p class="text-gray-400 text-center">
-          Начинайте отправлять сообщения вашей аудитории
-        </p>
-      </div>
-    </div>
-  </section>
-
-        <section class="container mx-auto px-4 py-16 text-center">
-          <p class="text-3xl font-bold mb-6">СендиМакс</p>
-          <a
-            href="https://sendimax.ru"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="neon-button"
-          >
-            Перейти в приложение
-          </a>
-        </section></Layout>
+    <a
+      href="https://sendimax.ru"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="neon-button text-2xl py-4 px-8"
+    >
+      Попробовать SendiMax сейчас
+    </a>
+  </section><style is:inline>
+    @keyframes marquee {
+      from {
+        transform: translateX(0);
+      }
+      to {
+        transform: translateX(-50%);
+      }
+    }
+    .marquee-wrapper {
+      overflow: hidden;
+      position: relative;
+    }
+    .marquee-wrapper:before,
+    .marquee-wrapper:after {
+      content: '';
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 5rem;
+      z-index: 2;
+    }
+    .marquee-wrapper:before {
+      left: 0;
+      background: linear-gradient(
+        to right,
+        rgb(17 12 90 / 1),
+        rgb(17 12 90 / 0)
+      );
+    }
+    .marquee-wrapper:after {
+      right: 0;
+      background: linear-gradient(
+        to left,
+        rgb(17 12 90 / 1),
+        rgb(17 12 90 / 0)
+      );
+    }
+    .marquee-content {
+      display: flex;
+      flex-shrink: 0;
+      animation: marquee 60s linear infinite;
+      justify-content: space-around;
+      min-width: 200%; /* Ensure it's wide enough for the duplicated content */
+    }
+    .marquee-content:hover {
+      animation-play-state: paused;
+    }
+    .marquee-item {
+      flex: 0 0 auto;
+      width: 384px; /* w-96 */
+      margin: 0 1rem;
+      box-sizing: border-box;
+    }
+  </style>
+</Layout>
